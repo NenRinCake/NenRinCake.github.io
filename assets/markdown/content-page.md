@@ -27,7 +27,8 @@
 ### 多智能体系统 (Multi-Agent System)
 
 * **Agent-as-Peer-Debriefer: A Multi-Agent Framework with Perspective-Based Refinement for Qualitative Analysis**  
-  <font color=#66ccff><u>Zhimin Lin</u></font>, Kun Cheng, Zhiyao Shu, Junhua Fang, Juntao Li, Fan Bai, Jie Gao
+  <font color=#66ccff><u>Zhimin Lin</u></font>, Kun Cheng, Zhiyao Shu, Junhua Fang, Juntao Li, Fan Bai, Jie Gao  
+  **EMNLP 2026 Main Conference**  
   [[Paper](https://arxiv.org/pdf/2605.24600)] [[Code](https://github.com/NenRinCake/Agent-as-Peer-Debriefer)]
   
 
