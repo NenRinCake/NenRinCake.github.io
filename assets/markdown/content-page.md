@@ -18,6 +18,8 @@
 
 # 论文与预印本
 
+<sup>&ast;</sup> 表示同等贡献。
+
 ### 测试时缩放 (Test-Time Scaling)
 
 * **When to Vote, When to Rewrite: Disagreement-Guided Strategy Routing for Test-Time Scaling**  
@@ -30,6 +32,12 @@
   <font color=#66ccff><u>Zhimin Lin</u></font>, Kun Cheng, Zhiyao Shu, Junhua Fang, Juntao Li, Fan Bai, Jie Gao  
   **EMNLP 2026 Main Conference**  
   [[Paper](https://arxiv.org/pdf/2605.24600)] [[Code](https://github.com/NenRinCake/Agent-as-Peer-Debriefer)]
+
+### 多模态视频理解 (Multimodal Video Understanding)
+
+* **Coarse Indexing, Fine Evidence: Decoupling Temporal Granularity in Long-Video RAG**  
+  Zhe Jin<sup>&ast;</sup>, <font color=#66ccff><u>Zhimin Lin</u></font><sup>&ast;</sup>, Bin Zheng, Junhua Fang, Huihua Yang  
+  [[Paper](https://arxiv.org/pdf/2608.23011)] [[Code](https://github.com/jinzz831/DAGC)]
   
 
 <br>
