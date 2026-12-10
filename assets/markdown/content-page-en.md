@@ -1,10 +1,10 @@
 # About Me
 
-I am a Master's student at the [Institute of Artificial Intelligence, Soochow University](https://iai.suda.edu.cn/), under the supervision of [Professor Juntao Li](https://lijuntaopku.github.io/) and [Professor Junhua Fang](https://web.suda.edu.cn/jhfang/).
+I am a master's student at the [Institute of Artificial Intelligence, Soochow University](https://iai.suda.edu.cn/), advised by [Prof. Juntao Li](https://lijuntaopku.github.io/) and [Prof. Junhua Fang](https://web.suda.edu.cn/jhfang/). I was admitted in 2025 through the recommendation-based admission program, exempt from the national postgraduate entrance examination.
 
-I obtained my Bachelor's degree in Software Engineering (2021-2025) in 2025. During my undergraduate studies, I participated in or led various projects including "High-Resolution Remote Sensing Image Classification," "Virtual Reality Digital Exhibition Hall," and "Substation Training Safety Monitoring and Assessment Platform." I successfully registered two computer software copyrights [(here)](https://register.ccopyright.com.cn/publicInquiry.html?type=softList&registerNumber=2024SR1003771&keyWord=%E6%9E%97%E6%99%BA%E6%95%8F&publicityType=ALL&registerDateType=ALL) and secured one National College Student Innovation and Entrepreneurship Project [(here)](http://gjcxcy.bjtu.edu.cn/NewLXItemListForStudentDetail.aspx?ItemNo=1331767&year=2024&type=student&IsLXItem=0). I was admitted to Soochow University for a Master's degree through postgraduate recommendation.
+My research interests lie in artificial intelligence and large language models, with a particular focus on <font color=#0077AA>LLM Reasoning</font>, <font color=#0077AA>Agent Systems</font>, and <font color=#0077AA>Multimodal Understanding</font>. My research aims to develop more reliable, efficient, and autonomous AI systems.
 
-Currently, my research focuses on <font color=#0077AA>Natural Language Processing</font>, particularly in accelerating inference and lightweight implementation of large language models. I also have interests in multimodality, long and short-term memory capabilities of large models, and voice cloning.
+In the longer term, I am particularly interested in <font color=#0077AA>Human-Centered AI</font>, especially human–AI interaction, personalized intelligence, and human-like intelligence. I envision AI that not only understands the world but also understands individuals, and that not only accomplishes tasks but also continuously learns, adapts, and grows through long-term interaction.
 
 <br>
 
