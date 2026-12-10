@@ -20,11 +20,15 @@
 
 <sup>&ast;</sup> 表示同等贡献。
 
-### 测试时缩放 (Test-Time Scaling)
+### 大模型推理与验证（LLM Reasoning and Verification）
 
 * **When to Vote, When to Rewrite: Answer Stability Guides Test-Time Scaling**  
   <font color=#66ccff><u>Zhimin Lin</u></font>, Yixin Ji, Jinpeng Li, Yu Luo, Dong Li, Min Zhang  
   [[Paper](https://arxiv.org/pdf/2604.26644)] [[Code](https://github.com/NenRinCake/PIVOT_Stability-Guided-Routing)]
+
+* **Duet-PRM: Factorizing Plan Reliability and Step Correctness in Process Reward Models**  
+  <font color=#66ccff><u>Zhimin Lin</u></font>, Morunliu Yang, Chen Zhong, Juntao Li, Min Zhang  
+  [[Paper](https://arxiv.org/pdf/2612.02167)] [[Code](https://github.com/NenRinCake/Duet-PRM)]
 
 ### 多智能体系统 (Multi-Agent Systems)
 
@@ -42,34 +46,27 @@
 
 <br>
 
+# 荣誉与奖学金
+
+2026年苏州大学特等奖学金（¥13,000）　2026/12
+
+2025年苏州大学一等奖学金（¥9,000）　2025/12
+
+第四届美澜基金会奖学金（¥3,500）　2025/08
+
+第十四届聚德教育基金会奖学金（¥3,000）　2025/08
+
+科技创新奖学金（¥5,000）　2024/11
+
+优秀学生奖学金（连续四学年，累计 ¥6,000）　2021–2025
+
+<br>
+
 # 参与项目
 
 [基于 Yolo 的变电站智能出勤与安全帽佩戴检测系统](http://gjcxcy.bjtu.edu.cn/NewLXItemListForStudentDetail.aspx?ItemNo=1331767&year=2024&type=student&IsLXItem=0)
 
 <br>
-
-# 获得奖金
-
-苏州大学一等奖学金 2025/12
-
-第四届美澜基金会奖学金 2025/8
-
-第十四届聚德教育基金会奖学金 2025/8
-
-2024 - 2025学年优秀学生奖学金 2025/5
-
-2023 - 2024学年科技创新奖学金 2024/11
-
-2023 - 2024学年优秀学生奖学金 2024/11
-
-2022 - 2023学年优秀学生奖学金 2023/11
-
-华为昇腾AI大赛奖金 2023/7
-
-2021 - 2022学年优秀学生奖学金 2022/10
-
-<br>
-
 
 <!--
 # 获得奖项
