@@ -60,9 +60,11 @@ Outstanding Student Scholarship (Four Consecutive Academic Years, CNY 6,000 in T
 
 <br>
 
-# Projects
+# Research & Innovation
 
-[Yolo-based smart attendance and helmet wearing detection system for substations](http://gjcxcy.bjtu.edu.cn/NewLXItemListForStudentDetail.aspx?ItemNo=1331767&year=2024&type=student&IsLXItem=0)
+* **Safety Monitoring and Assessment Platform for Substation Practical Training**  
+  National Undergraduate Innovation and Entrepreneurship Training Program | Project Lead | 1 Software Copyright Registration  
+  [[Project](http://gjcxcy.bjtu.edu.cn/NewLXItemListForStudentDetail.aspx?ItemNo=1331767&year=2024&type=student&IsLXItem=0)] [[Copyright](https://register.ccopyright.com.cn/publicInquiry.html?type=softList&registerNumber=2024SR1003771&keyWord=%E6%9E%97%E6%99%BA%E6%95%8F&publicityType=ALL&registerDateType=ALL)]
 
 <br>
 
