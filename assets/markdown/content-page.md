@@ -20,7 +20,7 @@
 
 <sup>&ast;</sup> 表示同等贡献。
 
-### 大模型推理与验证（LLM Reasoning and Verification）
+### 大模型推理（LLM Reasoning）
 
 * **When to Vote, When to Rewrite: Answer Stability Guides Test-Time Scaling**  
   <font color=#66ccff><u>Zhimin Lin</u></font>, Yixin Ji, Jinpeng Li, Yu Luo, Dong Li, Min Zhang  
@@ -30,14 +30,14 @@
   <font color=#66ccff><u>Zhimin Lin</u></font>, Morunliu Yang, Chen Zhong, Juntao Li, Min Zhang  
   [[Paper](https://arxiv.org/pdf/2612.02167)] [[Code](https://github.com/NenRinCake/Duet-PRM)]
 
-### 多智能体系统 (Multi-Agent Systems)
+### 智能体系统 (Agent Systems)
 
 * **Agent-as-Peer-Debriefer: A Multi-Agent Framework with Perspective-Based Refinement for Qualitative Analysis**  
   <font color=#66ccff><u>Zhimin Lin</u></font>, Kun Cheng, Zhiyao Shu, Junhua Fang, Juntao Li, Fan Bai, Jie Gao  
   **EMNLP 2026 Main Conference**  
   [[Paper](https://arxiv.org/pdf/2605.24600)] [[Code](https://github.com/NenRinCake/Agent-as-Peer-Debriefer)]
 
-### 多模态视频理解 (Multimodal Video Understanding)
+### 多模态理解 (Multimodal Understanding)
 
 * **Coarse Indexing, Fine Evidence: Decoupling Temporal Granularity in Long-Video RAG**  
   Zhe Jin<sup>&ast;</sup>, <font color=#66ccff><u>Zhimin Lin</u></font><sup>&ast;</sup>, Bin Zheng, Junhua Fang, Huihua Yang  
