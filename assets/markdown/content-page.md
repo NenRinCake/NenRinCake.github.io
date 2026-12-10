@@ -61,9 +61,11 @@
 
 <br>
 
-# 参与项目
+# 科研与创新成果
 
-[基于 Yolo 的变电站智能出勤与安全帽佩戴检测系统](http://gjcxcy.bjtu.edu.cn/NewLXItemListForStudentDetail.aspx?ItemNo=1331767&year=2024&type=student&IsLXItem=0)
+* **变电站实训安全监测与考核平台**  
+  国家级大学生创新创业训练计划项目 | 项目负责人 | 软件著作权1项  
+  [[Project](http://gjcxcy.bjtu.edu.cn/NewLXItemListForStudentDetail.aspx?ItemNo=1331767&year=2024&type=student&IsLXItem=0)] [[Copyright](https://register.ccopyright.com.cn/publicInquiry.html?type=softList&registerNumber=2024SR1003771&keyWord=%E6%9E%97%E6%99%BA%E6%95%8F&publicityType=ALL&registerDateType=ALL)]
 
 <br>
 
