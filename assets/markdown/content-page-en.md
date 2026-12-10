@@ -20,20 +20,24 @@ Currently, my research focuses on <font color=#0077AA>Natural Language Processin
 
 <sup>&ast;</sup> Equal contribution.
 
-### Test-Time Scaling
+### LLM Reasoning
 
 * **When to Vote, When to Rewrite: Answer Stability Guides Test-Time Scaling**  
   <font color=#66ccff><u>Zhimin Lin</u></font>, Yixin Ji, Jinpeng Li, Yu Luo, Dong Li, Min Zhang  
   [[Paper](https://arxiv.org/pdf/2604.26644)] [[Code](https://github.com/NenRinCake/PIVOT_Stability-Guided-Routing)]
 
-### Multi-Agent Systems
+* **Duet-PRM: Factorizing Plan Reliability and Step Correctness in Process Reward Models**  
+  <font color=#66ccff><u>Zhimin Lin</u></font>, Morunliu Yang, Chen Zhong, Juntao Li, Min Zhang  
+  [[Paper](https://arxiv.org/pdf/2612.02167)] [[Code](https://github.com/NenRinCake/Duet-PRM)]
+
+### Agent Systems
 
 * **Agent-as-Peer-Debriefer: A Multi-Agent Framework with Perspective-Based Refinement for Qualitative Analysis**  
   <font color=#66ccff><u>Zhimin Lin</u></font>, Kun Cheng, Zhiyao Shu, Junhua Fang,  Juntao Li, Fan Bai, Jie Gao  
   **EMNLP 2026 Main Conference**  
   [[Paper](https://arxiv.org/pdf/2605.24600)] [[Code](https://github.com/NenRinCake/Agent-as-Peer-Debriefer)]
 
-### Multimodal Video Understanding
+### Multimodal Understanding
 
 * **Coarse Indexing, Fine Evidence: Decoupling Temporal Granularity in Long-Video RAG**  
   Zhe Jin<sup>&ast;</sup>, <font color=#66ccff><u>Zhimin Lin</u></font><sup>&ast;</sup>, Bin Zheng, Junhua Fang, Huihua Yang  
@@ -41,31 +45,25 @@ Currently, my research focuses on <font color=#0077AA>Natural Language Processin
 
 <br>
 
-# Projects
+# Honors & Awards
 
-[Yolo-based smart attendance and helmet wearing detection system for substations](http://gjcxcy.bjtu.edu.cn/NewLXItemListForStudentDetail.aspx?ItemNo=1331767&year=2024&type=student&IsLXItem=0)
+Special-Class Scholarship, Soochow University (CNY 13,000)　December 2026
+
+First-Class Scholarship, Soochow University (CNY 9,000)　December 2025
+
+The 4th Meilan Foundation Scholarship (CNY 3,500)　August 2025
+
+The 14th Jude Education Foundation Scholarship (CNY 3,000)　August 2025
+
+Scientific and Technological Innovation Scholarship (CNY 5,000)　November 2024
+
+Outstanding Student Scholarship (Four Consecutive Academic Years, CNY 6,000 in Total)　2021–2025
 
 <br>
 
-# Scholarships
+# Projects
 
-First-Class Scholarship, Soochow University, December 2025
-
-The 4th Meilan Foundation Scholarship, August 2025
-
-The 14th Jude Education Foundation Scholarship, August 2025
-
-Outstanding Student Scholarship, 2024-2025 Academic Year, May 2025
-
-Scientific and Technological Innovation Scholarship, 2023-2024 Academic Year, November 2024
-
-Outstanding Student Scholarship, 2023-2024 Academic Year, November 2024
-
-Outstanding Student Scholarship, 2022-2023 Academic Year, November 2023
-
-Huawei Ascend AI Competition Scholarship, July 2023
-
-Outstanding Student Scholarship, 2021-2022 Academic Year, October 2022
+[Yolo-based smart attendance and helmet wearing detection system for substations](http://gjcxcy.bjtu.edu.cn/NewLXItemListForStudentDetail.aspx?ItemNo=1331767&year=2024&type=student&IsLXItem=0)
 
 <br>
 
