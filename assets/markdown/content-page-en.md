@@ -16,6 +16,18 @@ In the longer term, I am particularly interested in <font color=#0077AA>Human-Ce
 
 <br>
 
+# Research Experience
+
+* **Huawei · Multimodal Model Lab (2012 Labs)**  
+  Research Intern | 2026.XX – Present · Shanghai, China  
+  GUI Agents, World Models, Active Exploration and Decision-Making, Reinforcement Learning
+
+* **Harbin Institute of Technology, Shenzhen (HITSZ)**  
+  Research Intern (HIT–Huawei Joint Research Project) | 2026.XX – 2026.XX · Shenzhen, China  
+  Complex Mathematical Reasoning, Automated Process Supervision, Process Reward Models
+
+<br>
+
 # Publications & Preprints
 
 <sup>&ast;</sup> Equal contribution.
